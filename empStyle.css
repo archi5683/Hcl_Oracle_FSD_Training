@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+label {
+    width: 150px;
+    font-weight: bold;
+    color: #333;
+}
+
+input {
+    width: 60%;
+    padding: 10px;
+    border: 1.5px solid #333;
+    border-radius: 3px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 11px 22px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 150px;
+}
+
+button:hover {
+    background-color: #1749b5;
+}
+
+.employee-table {
+    width: 100%;
+    border: 2px solid black;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.employee-table th,
+.employee-table td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+
+.employee-table th {
+    background-color: #c2cce1;
+    color: black;
+}
+
+.employee-table tr:nth-child(even) {
+    background-color: #f2f5fa;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+select {
+    width: 60%;
+    padding: 10px;
+    border: 1.5px solid #333;
+    border-radius: 3px;
+    font-size: 15px;
+}
+.edit-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 7px 14px;
+    margin: 3px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+    color: white;
+    padding: 7px 14px;
+    margin: 3px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background-color: #1749b5;
+}
+
+.delete-btn:hover {
+    background-color: #991b1b;
+}
+.edit-btn,
+.delete-btn {
+    margin-left: 3px;
+}

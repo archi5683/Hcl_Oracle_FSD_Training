@@ -1,0 +1,8 @@
+num = take user input
+count = 0
+while(num>0){
+    rem = num%10
+    num/=10
+    count++
+}
+print count

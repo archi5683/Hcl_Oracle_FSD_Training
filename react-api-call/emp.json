@@ -1,0 +1,30 @@
+{
+  "employees": [
+    {
+      "name": "Archi Gupta",
+      "email": "archi@gmail.com",
+      "id": "qB9b0xfPqkg"
+    },
+    {
+      "name": "Ananya choudhary",
+      "email": "ananya@gmail.com",
+      "id": "_jeduz-vpYs"
+    },
+    {
+      "name": "Khushi",
+      "email": "khushi@gmail.com",
+      "id": "r6ZnHJayhUs"
+    },
+    {
+      "name": "abc",
+      "email": "abc@123",
+      "id": "BkD8M6wyWG4"
+    },
+    {
+      "name": "Generic H2 (Embedded)",
+      "email": "g@emd",
+      "id": "--buwpFxzlk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
